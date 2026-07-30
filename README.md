@@ -7,7 +7,7 @@ Building robust, scalable applications with a focus on modularity and high-perfo
 
 ### 🛠️ Core Tech Stack
 
-* **🚀 Backend:** PHP (Laravel), Python (Django), MySQL, PostgreSQL
+* **🚀 Backend:** Python (Django), PHP (Laravel), MySQL, PostgreSQL
 * **🎨 Frontend:** React, TypeScript, Tailwind CSS, Livewire
 * **☁️ Cloud & Infra:** Google Cloud (GCP), Nginx, Apache, Docker
 * **📐 Design & Strategy:** Figma, UI/UX for Enterprise, RBAC & Database Optimization
