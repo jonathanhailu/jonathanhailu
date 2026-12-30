@@ -20,7 +20,7 @@ Backend-focused developer building business applications, ERP integrations, and 
 - **Enterprise inventory systems** — Business applications for inventory costing, warehouse operations, and stock management.
 - **Multi-tenant ERP development** — Ongoing integration of a custom frontend with enterprise inventory and accounting workflows.
 - **Examix** — Online examination platform with weighted scoring, examinee data isolation, bulk imports, and administrator workflows.
-- **[Herlux](https://github.com/jonathanhailu/her-lux)** — E-commerce platform supporting products, orders, and inventory management.
+- **Herlux** — E-commerce platform supporting products, orders, and inventory management.
 
 Some enterprise projects are not publicly available. I keep confidential source code and business data private.
 
